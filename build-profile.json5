@@ -1,0 +1,44 @@
+{
+  "app": {
+    // 签名配置不入库：证书路径与口令属于本机材料，公开仓库里一律留空。
+    // 需要在 CLI 出可安装的 HAP 时，在 DevEco Studio 里点一次
+    // File > Project Structure > Signing Configs > Automatically generate signature，
+    // IDE 会把 signingConfigs 写回本文件（此时请勿提交该改动）。
+    "products": [
+      {
+        "name": "default",
+        "compatibleSdkVersion": "5.1.0(18)",
+        "targetSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

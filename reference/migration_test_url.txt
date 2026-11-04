@@ -1,0 +1,1 @@
+otpauth-migration://offline?data=Ci0KCkhlbGxvId6tvu8SEWFsaWNlQGV4YW1wbGUuY29tGgZHaXRIdWIgASgBMAIKKwoKVGVzdFNlY3JldBIPYm9iQGV4YW1wbGUuY29tGgZHb29nbGUgAigCMAIQARgBIAAo0gk%3D

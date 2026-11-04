@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-11.00 -11.00 122.00 122.00" width="122" height="122" role="img">
+<rect x="-11.00" y="-11.00" width="122.00" height="122.00" fill="#F3F0E8"/>
+<rect x="-11.00" y="-11.00" width="122.00" height="122.00" fill="none" stroke="#0E1F2B" stroke-width="0.6" stroke-dasharray="3 2.5"/>
+<path d="M 53.345 81.825 A 32.000 32.000 0 1 1 78.254 65.023" fill="none" stroke="#146C94" stroke-width="11" stroke-linecap="butt"/>
+<text x="50.00" y="-3.85" font-family="Helvetica,Arial,sans-serif" font-size="4" fill="#0E1F2B" text-anchor="middle">clear space = X</text>
+</svg>

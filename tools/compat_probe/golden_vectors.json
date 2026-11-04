@@ -1,0 +1,149 @@
+{
+  "encoding": {
+    "base32_roundtrip": true,
+    "base32_sample": "AAAQEA777Y"
+  },
+  "crypto": {
+    "decrypted_content_version": 1,
+    "decrypt_aegis_encrypted_with_test": true
+  },
+  "otp_rfc": {
+    "hotp": [
+      {
+        "counter": 0,
+        "expected": "755224",
+        "got": "755224",
+        "ok": true
+      },
+      {
+        "counter": 1,
+        "expected": "287082",
+        "got": "287082",
+        "ok": true
+      },
+      {
+        "counter": 2,
+        "expected": "359152",
+        "got": "359152",
+        "ok": true
+      },
+      {
+        "counter": 3,
+        "expected": "969429",
+        "got": "969429",
+        "ok": true
+      },
+      {
+        "counter": 4,
+        "expected": "338314",
+        "got": "338314",
+        "ok": true
+      },
+      {
+        "counter": 5,
+        "expected": "254676",
+        "got": "254676",
+        "ok": true
+      },
+      {
+        "counter": 6,
+        "expected": "287922",
+        "got": "287922",
+        "ok": true
+      },
+      {
+        "counter": 7,
+        "expected": "162583",
+        "got": "162583",
+        "ok": true
+      },
+      {
+        "counter": 8,
+        "expected": "399871",
+        "got": "399871",
+        "ok": true
+      },
+      {
+        "counter": 9,
+        "expected": "520489",
+        "got": "520489",
+        "ok": true
+      }
+    ],
+    "totp": [
+      {
+        "T": 59,
+        "expected": "94287082",
+        "got": "94287082",
+        "ok": true
+      }
+    ],
+    "all_ok": true
+  },
+  "fixture": {
+    "entry_count": 7,
+    "entries": [
+      {
+        "type": "totp",
+        "issuer": "Deno",
+        "name": "Mason",
+        "algo": "SHA1",
+        "digits": 6,
+        "sample_code": "097161"
+      },
+      {
+        "type": "totp",
+        "issuer": "SPDX",
+        "name": "James",
+        "algo": "SHA256",
+        "digits": 7,
+        "sample_code": "7908756"
+      },
+      {
+        "type": "totp",
+        "issuer": "Airbnb",
+        "name": "Elijah",
+        "algo": "SHA512",
+        "digits": 8,
+        "sample_code": "58591908"
+      },
+      {
+        "type": "hotp",
+        "issuer": "Issuu",
+        "name": "James",
+        "algo": "SHA1",
+        "digits": 6,
+        "sample_code": "807647"
+      },
+      {
+        "type": "hotp",
+        "issuer": "Air Canada",
+        "name": "Benjamin",
+        "algo": "SHA256",
+        "digits": 7,
+        "sample_code": "6286968"
+      },
+      {
+        "type": "hotp",
+        "issuer": "WWE",
+        "name": "Mason",
+        "algo": "SHA512",
+        "digits": 8,
+        "sample_code": "49609439"
+      },
+      {
+        "type": "steam",
+        "issuer": "Boeing",
+        "name": "Sophia",
+        "algo": "SHA1",
+        "digits": 5,
+        "sample_code": "V7FXP"
+      }
+    ]
+  },
+  "unverified": [
+    "steam",
+    "motp",
+    "yandex"
+  ]
+}

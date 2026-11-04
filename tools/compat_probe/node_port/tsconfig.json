@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "lib": ["ES2021"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "rootDir": "../../../entry/src/main/ets",
+    "outDir": "./dist"
+  },
+  "include": [
+    "../../../entry/src/main/ets/core/**/*.ts"
+  ],
+  "exclude": [
+    "../../../entry/src/main/ets/core/crypto/framework.ts"
+  ]
+}

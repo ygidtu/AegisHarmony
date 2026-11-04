@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/EntryDetail",
+    "pages/AddEntry",
+    "pages/Settings",
+    "pages/GroupManager",
+    "pages/BackupSettings"
+  ]
+}

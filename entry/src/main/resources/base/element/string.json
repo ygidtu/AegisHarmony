@@ -1,0 +1,1164 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Aegis 2FA client for HarmonyOS"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Aegis main ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Aegis"
+    },
+    {
+      "name": "reason_camera",
+      "value": "Scan QR codes to add two-factor authentication accounts"
+    },
+    {
+      "name": "reason_biometric",
+      "value": "Unlock the encrypted vault with biometric authentication"
+    },
+    {
+      "name": "pw_prompt",
+      "value": "输入备份密码"
+    },
+    {
+      "name": "password",
+      "value": "密码"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "ok",
+      "value": "确定"
+    },
+    {
+      "name": "set_master_pw",
+      "value": "设置主密码"
+    },
+    {
+      "name": "plain_pw_hint",
+      "value": "明文备份将以该密码加密保存到本机"
+    },
+    {
+      "name": "hotp_generate_failed",
+      "value": "HOTP 生成失败"
+    },
+    {
+      "name": "select_entries_first",
+      "value": "请先勾选条目"
+    },
+    {
+      "name": "select_to_delete",
+      "value": "先勾选要删除的条目"
+    },
+    {
+      "name": "delete_entry",
+      "value": "删除条目"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "bio_slot_cleared",
+      "value": "已清除失效的生物解锁槽，可在设置中重新启用"
+    },
+    {
+      "name": "bio_not_enrolled",
+      "value": "未启用生物解锁，请输入主密码（可在「设置 → 启用生物解锁」开启人脸/指纹）"
+    },
+    {
+      "name": "bio_stale",
+      "value": "生物解锁已失效（保管库已更换），请输入主密码解锁"
+    },
+    {
+      "name": "unlock_before_add",
+      "value": "请先解锁保管库再添加条目"
+    },
+    {
+      "name": "scan_add",
+      "value": "扫码添加"
+    },
+    {
+      "name": "manual_add",
+      "value": "手动填写"
+    },
+    {
+      "name": "add_entry",
+      "value": "添加条目"
+    },
+    {
+      "name": "add_entry_msg",
+      "value": "扫码读取 otpauth 二维码，或手动填写密钥与参数"
+    },
+    {
+      "name": "unlock_before_scan",
+      "value": "请先解锁保管库再扫码添加"
+    },
+    {
+      "name": "camera_denied",
+      "value": "未授予相机权限，无法扫码添加"
+    },
+    {
+      "name": "locked_pending_add",
+      "value": "保管库已锁定，解锁后将自动添加该条目"
+    },
+    {
+      "name": "no_vault_pending_add",
+      "value": "请先导入备份建立保管库，深链条目将随后自动添加"
+    },
+    {
+      "name": "entry_exists",
+      "value": "该条目已存在，未重复添加"
+    },
+    {
+      "name": "batch_all_exist",
+      "value": "本批条目均已存在，未重复添加"
+    },
+    {
+      "name": "tap_to_generate",
+      "value": "点击生成"
+    },
+    {
+      "name": "bio_or_pw_1",
+      "value": "人脸 / 指纹 / 密码解锁"
+    },
+    {
+      "name": "bio_or_pw_2",
+      "value": "请输入主密码解锁 · 解锁后可在设置开启人脸/指纹"
+    },
+    {
+      "name": "pw_placeholder_bio",
+      "value": "主密码（留空 = 生物解锁）"
+    },
+    {
+      "name": "pw_placeholder",
+      "value": "主密码"
+    },
+    {
+      "name": "unlocking",
+      "value": "解锁中…"
+    },
+    {
+      "name": "unlock",
+      "value": "解锁"
+    },
+    {
+      "name": "import_other_backup",
+      "value": "导入其它备份文件"
+    },
+    {
+      "name": "welcome_title",
+      "value": "欢迎使用 Aegis"
+    },
+    {
+      "name": "welcome_sub",
+      "value": "鸿蒙移植版 · 与 Android Aegis 备份完全兼容"
+    },
+    {
+      "name": "welcome_1",
+      "value": "导入 Android Aegis 导出的 .json 备份（明文或加密均可）。"
+    },
+    {
+      "name": "welcome_2",
+      "value": "导入后以主密码加密保存在本机，下次启动直接解锁。"
+    },
+    {
+      "name": "welcome_3",
+      "value": "导入后可随时用「扫码添加」新增条目。"
+    },
+    {
+      "name": "import_backup",
+      "value": "导入备份"
+    },
+    {
+      "name": "deselect_all",
+      "value": "取消全选"
+    },
+    {
+      "name": "select_all",
+      "value": "全选"
+    },
+    {
+      "name": "exit_batch",
+      "value": "退出"
+    },
+    {
+      "name": "add_to_group",
+      "value": "加入分组"
+    },
+    {
+      "name": "remove_from_group",
+      "value": "移出分组"
+    },
+    {
+      "name": "batch_hint",
+      "value": "按住条目上下拖动可调整顺序；点按可勾选后批量分组或删除"
+    },
+    {
+      "name": "sort_custom",
+      "value": "自定义"
+    },
+    {
+      "name": "select",
+      "value": "选择"
+    },
+    {
+      "name": "add_plus",
+      "value": "+ 添加"
+    },
+    {
+      "name": "lock",
+      "value": "锁定"
+    },
+    {
+      "name": "import",
+      "value": "导入"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "search_hint",
+      "value": "搜索条目…"
+    },
+    {
+      "name": "name",
+      "value": "名称"
+    },
+    {
+      "name": "group",
+      "value": "分组"
+    },
+    {
+      "name": "grp_added",
+      "value": "已将 %d 个条目加入分组"
+    },
+    {
+      "name": "grp_removed",
+      "value": "已将 %d 个条目移出分组"
+    },
+    {
+      "name": "copied_code",
+      "value": "已复制 %s"
+    },
+    {
+      "name": "delete_selected_q",
+      "value": "确定删除选中的 %d 条？删除不可撤销；已开启自动备份时会随即生成一份快照。"
+    },
+    {
+      "name": "deleted_n",
+      "value": "已删除 %d 条"
+    },
+    {
+      "name": "wrong_pw",
+      "value": "主密码不正确（输入 %d 位字符）"
+    },
+    {
+      "name": "unlock_failed_named",
+      "value": "解锁失败：%s（保管库文件可能损坏或槽位格式不受支持）"
+    },
+    {
+      "name": "added_entry",
+      "value": "已添加 %s「%s」"
+    },
+    {
+      "name": "migrated_n",
+      "value": "已迁移 %d 条%s，重复 %d 条已跳过"
+    },
+    {
+      "name": "n_entries_drag",
+      "value": "%d 条 · 长按拖动"
+    },
+    {
+      "name": "n_entries",
+      "value": "%d 条"
+    },
+    {
+      "name": "selected_of_total",
+      "value": "已选 %d / %d"
+    },
+    {
+      "name": "selected_n",
+      "value": "已选 %d"
+    },
+    {
+      "name": "all",
+      "value": "全部"
+    },
+    {
+      "name": "ungrouped",
+      "value": "未分组"
+    },
+    {
+      "name": "save_failed",
+      "value": "保存失败：%s"
+    },
+    {
+      "name": "delete_failed",
+      "value": "删除失败：%s"
+    },
+    {
+      "name": "import_failed",
+      "value": "导入失败：%s"
+    },
+    {
+      "name": "decrypt_failed",
+      "value": "解密失败：%s"
+    },
+    {
+      "name": "bio_failed",
+      "value": "生物解锁失败：%s（可输入主密码）"
+    },
+    {
+      "name": "scan_failed",
+      "value": "扫码失败：%s"
+    },
+    {
+      "name": "qr_parse_failed",
+      "value": "二维码解析失败：%s"
+    },
+    {
+      "name": "write_failed",
+      "value": "写入保管库失败：%s"
+    },
+    {
+      "name": "migration_parse_failed",
+      "value": "迁移二维码解析失败：%s"
+    },
+    {
+      "name": "autolock_set",
+      "value": "自动锁定已设为「%s」"
+    },
+    {
+      "name": "change_master_pw",
+      "value": "修改主密码"
+    },
+    {
+      "name": "new_pw_hint",
+      "value": "输入新密码；旧密码槽将被替换"
+    },
+    {
+      "name": "backup_pw_ph",
+      "value": "备份密码（留空＝用主密码）"
+    },
+    {
+      "name": "new_pw",
+      "value": "新密码"
+    },
+    {
+      "name": "new_pw_again_empty",
+      "value": "再输一次（留空同上）"
+    },
+    {
+      "name": "new_pw_confirm",
+      "value": "确认新密码"
+    },
+    {
+      "name": "use_master_pw",
+      "value": "用主密码"
+    },
+    {
+      "name": "empty_rules",
+      "value": "留空请两个框都留空，或两次输入一致"
+    },
+    {
+      "name": "pw_empty",
+      "value": "密码不能为空"
+    },
+    {
+      "name": "pw_mismatch",
+      "value": "两次输入不一致"
+    },
+    {
+      "name": "autolock",
+      "value": "自动锁定"
+    },
+    {
+      "name": "autolock_hint",
+      "value": "退到后台超过设定时长后自动锁定保管库；扫码/选取文件返回若未超时不受影响"
+    },
+    {
+      "name": "unavailable",
+      "value": "当前不可用"
+    },
+    {
+      "name": "unlock_to_enable_bio",
+      "value": "请先解锁后再启用生物解锁"
+    },
+    {
+      "name": "bio_enabled",
+      "value": "生物解锁已启用（人脸或指纹均可）"
+    },
+    {
+      "name": "bio_disabled",
+      "value": "生物解锁已关闭"
+    },
+    {
+      "name": "vault_unreadable",
+      "value": "当前库文件不可读"
+    },
+    {
+      "name": "enc_with_master",
+      "value": "（用主密码加密）"
+    },
+    {
+      "name": "enc_with_backup_pw",
+      "value": "（用你设置的备份密码加密）"
+    },
+    {
+      "name": "export_encrypted",
+      "value": "导出加密备份"
+    },
+    {
+      "name": "export_enc_hint",
+      "value": "可单独设一个备份密码；两个框都留空则用当前主密码加密（直接在 Aegis 里用主密码导入即可）"
+    },
+    {
+      "name": "plain_exported",
+      "value": "已导出明文备份（不含密码，请妥善保管）"
+    },
+    {
+      "name": "master_pw_changed",
+      "value": "主密码已修改"
+    },
+    {
+      "name": "back",
+      "value": "‹ 返回"
+    },
+    {
+      "name": "locked_warn",
+      "value": "保管库已锁定：导出、改密、生物与分组等高危操作需先解锁"
+    },
+    {
+      "name": "appearance",
+      "value": "外观"
+    },
+    {
+      "name": "appearance_hint",
+      "value": "深色/浅色是应用级设置，跟随系统时随系统的深色模式自动切换（切换后无需重启）"
+    },
+    {
+      "name": "auto_backup",
+      "value": "自动备份"
+    },
+    {
+      "name": "export_enc_hint_short",
+      "value": "密码留空即用主密码加密 · 需先解锁"
+    },
+    {
+      "name": "export_plain",
+      "value": "导出明文备份"
+    },
+    {
+      "name": "export_plain_hint",
+      "value": "需先解锁保管库（明文导出不含密码保护，慎用）"
+    },
+    {
+      "name": "unlock_required",
+      "value": "需先解锁保管库"
+    },
+    {
+      "name": "bio_off_label",
+      "value": "关闭生物解锁（人脸/指纹）"
+    },
+    {
+      "name": "bio_on_label",
+      "value": "启用生物解锁（人脸/指纹）"
+    },
+    {
+      "name": "group_manage",
+      "value": "分组管理"
+    },
+    {
+      "name": "lock_now",
+      "value": "立即锁定"
+    },
+    {
+      "name": "about_line1",
+      "value": "Aegis for HarmonyOS · 移植自 Android Aegis (GPLv3) · v0.1.0"
+    },
+    {
+      "name": "about_line2",
+      "value": "兼容性内核：scrypt + AES-256-GCM 备份格式与 Android 逐位兼容"
+    },
+    {
+      "name": "status_unlocked",
+      "value": "已解锁"
+    },
+    {
+      "name": "status_locked",
+      "value": "已锁定"
+    },
+    {
+      "name": "status_empty",
+      "value": "未导入"
+    },
+    {
+      "name": "vault_status",
+      "value": "保管库状态：%s · %d 条目 / %d 分组"
+    },
+    {
+      "name": "bio_op_failed",
+      "value": "生物解锁操作失败：%s"
+    },
+    {
+      "name": "export_failed",
+      "value": "导出失败：%s"
+    },
+    {
+      "name": "change_failed",
+      "value": "修改失败：%s"
+    },
+    {
+      "name": "autolock_now_desc",
+      "value": "立即（切走即锁定）"
+    },
+    {
+      "name": "autolock_30s",
+      "value": "30 秒"
+    },
+    {
+      "name": "autolock_1m",
+      "value": "1 分钟"
+    },
+    {
+      "name": "autolock_5m",
+      "value": "5 分钟"
+    },
+    {
+      "name": "autolock_never",
+      "value": "不自动锁定"
+    },
+    {
+      "name": "autolock_seconds",
+      "value": "%d 秒"
+    },
+    {
+      "name": "encrypted_exported",
+      "value": "已导出加密备份 aegis-harmony-encrypted.json"
+    },
+    {
+      "name": "private_dir",
+      "value": "应用私有目录"
+    },
+    {
+      "name": "chosen_folder",
+      "value": "已选文件夹"
+    },
+    {
+      "name": "never",
+      "value": "从未"
+    },
+    {
+      "name": "auto_off",
+      "value": "已关闭"
+    },
+    {
+      "name": "not_backed_up",
+      "value": "尚未备份"
+    },
+    {
+      "name": "last_backup_at",
+      "value": "最近 %s"
+    },
+    {
+      "name": "auto_status",
+      "value": "已开启 · 内容变更即备份 · %s · %s"
+    },
+    {
+      "name": "no_backup_dir",
+      "value": "未设置备份目录"
+    },
+    {
+      "name": "write_dir_failed",
+      "value": "写入 %s 失败：%s"
+    },
+    {
+      "name": "folder_not_selected",
+      "value": "尚未选择文件夹"
+    },
+    {
+      "name": "folder_not_writable",
+      "value": "该文件夹不可写：%s"
+    },
+    {
+      "name": "keep_recent_n",
+      "value": "最近 %d 份"
+    },
+    {
+      "name": "snapshots_count",
+      "value": "已有快照（%d）"
+    },
+    {
+      "name": "snapshots_cleared_n",
+      "value": "已删除 %d 份快照"
+    },
+    {
+      "name": "backup_locked",
+      "value": "保管库已锁定，解锁后才能备份"
+    },
+    {
+      "name": "saved_out",
+      "value": "已另存到你选择的位置"
+    },
+    {
+      "name": "folder_chosen",
+      "value": "已选择备份文件夹：%s"
+    },
+    {
+      "name": "folder_failed_toast",
+      "value": "该文件夹没能用于备份，原因见下方"
+    },
+    {
+      "name": "folder_writable",
+      "value": "目录可写，可以正常自动备份"
+    },
+    {
+      "name": "folder_still_unwritable",
+      "value": "该目录仍不可写，原因见下方"
+    },
+    {
+      "name": "folder_revoked",
+      "value": "已撤销该文件夹的授权"
+    },
+    {
+      "name": "auto_off_hint",
+      "value": "关闭时不会自动生成快照"
+    },
+    {
+      "name": "backup_location",
+      "value": "备份存放位置"
+    },
+    {
+      "name": "private_dir_hint",
+      "value": "无需授权 · 卸载应用会连同备份一起删除"
+    },
+    {
+      "name": "public_folder",
+      "value": "自选文件夹（公共目录）"
+    },
+    {
+      "name": "folder_not_chosen_hint",
+      "value": "尚未选择 · 卸载不丢，但目录对其他应用可见"
+    },
+    {
+      "name": "change_folder",
+      "value": "更换文件夹"
+    },
+    {
+      "name": "choose_folder",
+      "value": "选择文件夹"
+    },
+    {
+      "name": "test_writable",
+      "value": "检测可写"
+    },
+    {
+      "name": "clear_permission",
+      "value": "清除授权"
+    },
+    {
+      "name": "folder_risk_external",
+      "value": "⚠ 该文件夹对其他应用和文件管理器可见：快照内容仍是加密的，但建议选私人目录。"
+    },
+    {
+      "name": "folder_risk_private",
+      "value": "⚠ 私有目录会随应用卸载被删除：卸载前请先用「另存」把需要的快照取出来。"
+    },
+    {
+      "name": "trigger_title",
+      "value": "触发方式：内容变更即备份"
+    },
+    {
+      "name": "trigger_hint",
+      "value": "保管库内容一旦改变（增删改条目、改分组、改主密码等）就写一份快照；内容没变不会重复备份，连续操作会合并成一次。"
+    },
+    {
+      "name": "naming_title",
+      "value": "版本策略"
+    },
+    {
+      "name": "naming_ts",
+      "value": "按时间戳保留多份"
+    },
+    {
+      "name": "naming_ts_hint",
+      "value": "每次变更写一份新文件，超出保留份数的旧快照自动删除"
+    },
+    {
+      "name": "naming_single",
+      "value": "固定文件名覆盖"
+    },
+    {
+      "name": "naming_single_hint",
+      "value": "始终写同一个 aegis-backup.json，只留最新一份（适合网盘/同步目录）"
+    },
+    {
+      "name": "naming_note_single",
+      "value": "切换只影响之后怎么写，已有的时间戳快照不会被删除。"
+    },
+    {
+      "name": "naming_note_ts",
+      "value": "保留份数只作用于时间戳快照；固定名文件按份数不算在内。"
+    },
+    {
+      "name": "keep_title",
+      "value": "保留份数（超出的旧快照自动删除）"
+    },
+    {
+      "name": "bk_pw_set",
+      "value": "备份密码：已设置"
+    },
+    {
+      "name": "bk_pw_unset",
+      "value": "备份密码：未设置（用主密码打开快照）"
+    },
+    {
+      "name": "bk_pw_replace_ph",
+      "value": "输入新密码以替换"
+    },
+    {
+      "name": "bk_pw_reuse_ph",
+      "value": "留空则复用当前库"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "clear",
+      "value": "清除"
+    },
+    {
+      "name": "bk_pw_saved",
+      "value": "备份密码已保存"
+    },
+    {
+      "name": "bk_pw_cleared",
+      "value": "已改用主密码封装快照"
+    },
+    {
+      "name": "bk_pw_hint",
+      "value": "备份密码保存在应用沙箱内，用于单独解开快照；不设置则快照与当前库同加密方式。"
+    },
+    {
+      "name": "last_backup",
+      "value": "最近备份"
+    },
+    {
+      "name": "backing_up",
+      "value": "备份中…"
+    },
+    {
+      "name": "backup_now",
+      "value": "立即备份"
+    },
+    {
+      "name": "clear_all",
+      "value": "清空"
+    },
+    {
+      "name": "no_snapshots_yet",
+      "value": "还没有快照。开启自动备份后，保管库内容一变更就会自动生成一份。"
+    },
+    {
+      "name": "save_as",
+      "value": "另存"
+    },
+    {
+      "name": "snap_external_note",
+      "value": "当前快照写在你选择的文件夹里，卸载应用不会删除它们。"
+    },
+    {
+      "name": "snap_private_note",
+      "value": "当前快照写在应用私有目录里，卸载应用会一并删除。"
+    },
+    {
+      "name": "snap_tip",
+      "value": "换机或长期保存，建议用快照行的「另存」或设置页「导出加密备份」，另存到你信任的位置。"
+    },
+    {
+      "name": "save_out_failed",
+      "value": "另存失败：%s"
+    },
+    {
+      "name": "backup_skipped",
+      "value": "备份未执行"
+    },
+    {
+      "name": "backup_failed",
+      "value": "备份失败：%s"
+    },
+    {
+      "name": "folder_not_chosen",
+      "value": "尚未选择"
+    },
+    {
+      "name": "snap_time_size",
+      "value": "%s · %s"
+    },
+    {
+      "name": "backup_done",
+      "value": "已备份：%s"
+    },
+    {
+      "name": "groups_line",
+      "value": "分组：%s"
+    },
+    {
+      "name": "digits_n",
+      "value": "%d 位"
+    },
+    {
+      "name": "delete_entry_q",
+      "value": "确定删除「%s」吗？该操作会立即写回加密保管库，不可撤销。"
+    },
+    {
+      "name": "random_key_failed",
+      "value": "生成随机密钥失败"
+    },
+    {
+      "name": "bad_base32",
+      "value": "密钥不是合法的 Base32 字符串，未保存"
+    },
+    {
+      "name": "saved",
+      "value": "已保存"
+    },
+    {
+      "name": "deleted",
+      "value": "已删除"
+    },
+    {
+      "name": "entry_detail",
+      "value": "条目详情"
+    },
+    {
+      "name": "entry_missing",
+      "value": "条目不存在（可能已被删除）"
+    },
+    {
+      "name": "refresh_code",
+      "value": "刷新验证码"
+    },
+    {
+      "name": "secret_section",
+      "value": "密钥与参数（改动后需保存）"
+    },
+    {
+      "name": "base32_secret",
+      "value": "Base32 密钥"
+    },
+    {
+      "name": "gen_random_key",
+      "value": "生成随机密钥"
+    },
+    {
+      "name": "counter",
+      "value": "计数器"
+    },
+    {
+      "name": "pin_4",
+      "value": "PIN（4 位数字）"
+    },
+    {
+      "name": "eg_pin",
+      "value": "如 1234"
+    },
+    {
+      "name": "issuer",
+      "value": "发行方"
+    },
+    {
+      "name": "issuer_ph",
+      "value": "发行方（issuer）"
+    },
+    {
+      "name": "name_account",
+      "value": "名称 / 账户"
+    },
+    {
+      "name": "name_ph",
+      "value": "名称（name）"
+    },
+    {
+      "name": "note",
+      "value": "备注"
+    },
+    {
+      "name": "note_ph",
+      "value": "备注（可空）"
+    },
+    {
+      "name": "favorite",
+      "value": "收藏"
+    },
+    {
+      "name": "no_groups_yet",
+      "value": "尚无分组 — 可在「设置 → 分组管理」中创建"
+    },
+    {
+      "name": "save_dirty",
+      "value": "保存*"
+    },
+    {
+      "name": "no_groups",
+      "value": "（无分组）"
+    },
+    {
+      "name": "cannot_generate",
+      "value": "（无法生成）"
+    },
+    {
+      "name": "detail_save_failed",
+      "value": "保存失败：%s"
+    },
+    {
+      "name": "pin_required",
+      "value": "%s 需要 PIN，未保存"
+    },
+    {
+      "name": "detail_meta",
+      "value": "类型 %s · %d 位 · 算法 %s"
+    },
+    {
+      "name": "current_meta",
+      "value": "当前：%s · %d 位 · 算法 %s"
+    },
+    {
+      "name": "meta_counter",
+      "value": " · 计数器 %d"
+    },
+    {
+      "name": "meta_period",
+      "value": " · 周期 %d 秒"
+    },
+    {
+      "name": "preview_line",
+      "value": "试算 %s"
+    },
+    {
+      "name": "add_locked",
+      "value": "保管库未解锁，无法添加条目"
+    },
+    {
+      "name": "need_issuer_or_name",
+      "value": "请至少填写发行方或账户名称"
+    },
+    {
+      "name": "need_secret",
+      "value": "请填写密钥（Base32）"
+    },
+    {
+      "name": "invalid_base32",
+      "value": "密钥不是合法的 Base32 字符串"
+    },
+    {
+      "name": "secret_empty",
+      "value": "密钥为空，无法生成验证码"
+    },
+    {
+      "name": "dup_entry",
+      "value": "该条目已存在（密钥与名称重复），未重复添加"
+    },
+    {
+      "name": "type",
+      "value": "类型"
+    },
+    {
+      "name": "eg_issuer",
+      "value": "如 GitHub"
+    },
+    {
+      "name": "account_name",
+      "value": "账户名称（name）"
+    },
+    {
+      "name": "eg_account",
+      "value": "如 alice@example.com"
+    },
+    {
+      "name": "secret_field",
+      "value": "密钥（Base32）"
+    },
+    {
+      "name": "eg_secret",
+      "value": "如 JBSWY3DPEHPK3PXP"
+    },
+    {
+      "name": "advanced",
+      "value": "高级参数"
+    },
+    {
+      "name": "algo",
+      "value": "算法"
+    },
+    {
+      "name": "digits",
+      "value": "位数"
+    },
+    {
+      "name": "period_sec",
+      "value": "周期（秒）"
+    },
+    {
+      "name": "start_counter",
+      "value": "起始计数器"
+    },
+    {
+      "name": "groups_multi",
+      "value": "分组（可多选）"
+    },
+    {
+      "name": "preview_code",
+      "value": "试算验证码"
+    },
+    {
+      "name": "saving",
+      "value": "保存中…"
+    },
+    {
+      "name": "preview_failed",
+      "value": "试算失败：%s"
+    },
+    {
+      "name": "added_typed",
+      "value": "已添加 %s「%s」"
+    },
+    {
+      "name": "pin4_required",
+      "value": "%s 需要 4 位 PIN"
+    },
+    {
+      "name": "algo_line",
+      "value": "算法 %s · %d 位"
+    },
+    {
+      "name": "new_group",
+      "value": "新建分组"
+    },
+    {
+      "name": "group_name_ph",
+      "value": "分组名称"
+    },
+    {
+      "name": "no_entries",
+      "value": "暂无条目"
+    },
+    {
+      "name": "members",
+      "value": "成员"
+    },
+    {
+      "name": "rename",
+      "value": "重命名"
+    },
+    {
+      "name": "create_failed",
+      "value": "创建失败：名称为空或已存在"
+    },
+    {
+      "name": "rename_failed",
+      "value": "重命名失败"
+    },
+    {
+      "name": "group_updated",
+      "value": "分组已更新"
+    },
+    {
+      "name": "delete_group",
+      "value": "删除分组"
+    },
+    {
+      "name": "group_deleted",
+      "value": "分组已删除"
+    },
+    {
+      "name": "order_updated",
+      "value": "分组顺序已更新"
+    },
+    {
+      "name": "new_group_plus",
+      "value": "+ 新建分组"
+    },
+    {
+      "name": "groups_locked",
+      "value": "保管库已锁定，请先返回解锁后再管理分组"
+    },
+    {
+      "name": "drag_hint",
+      "value": "长按左侧 ⠿ 把手或分组名并上下拖动，即可调整顺序"
+    },
+    {
+      "name": "no_groups_empty",
+      "value": "还没有任何分组"
+    },
+    {
+      "name": "groups_hint",
+      "value": "在条目详情页可勾选条目所属分组；分组会随备份一同导出，Android Aegis 兼容。"
+    },
+    {
+      "name": "write_failed_short",
+      "value": "写入失败：%s"
+    },
+    {
+      "name": "usage_entries",
+      "value": "%d 个条目"
+    },
+    {
+      "name": "name_required",
+      "value": "名称不能为空"
+    },
+    {
+      "name": "delete_group_q",
+      "value": "确定删除分组「%s」吗？其中 %d 个条目不会被删除，仅解除分组归属。"
+    },
+    {
+      "name": "delete_empty_group_q",
+      "value": "确定删除空分组「%s」吗？"
+    },
+    {
+      "name": "backup_section",
+      "value": "备份"
+    },
+    {
+      "name": "security_section",
+      "value": "安全"
+    },
+    {
+      "name": "appearance_follow",
+      "value": "跟随系统"
+    },
+    {
+      "name": "appearance_light",
+      "value": "浅色"
+    },
+    {
+      "name": "appearance_dark",
+      "value": "深色"
+    },
+    {
+      "name": "language",
+      "value": "语言"
+    },
+    {
+      "name": "follow_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "edit_mode",
+      "value": "自定义模式"
+    },
+    {
+      "name": "done",
+      "value": "完成"
+    }
+  ]
+}

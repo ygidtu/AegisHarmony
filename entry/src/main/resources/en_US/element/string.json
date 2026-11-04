@@ -1,0 +1,1144 @@
+{
+  "string": [
+    {
+      "name": "pw_prompt",
+      "value": "Enter backup password"
+    },
+    {
+      "name": "password",
+      "value": "Password"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "set_master_pw",
+      "value": "Set master password"
+    },
+    {
+      "name": "plain_pw_hint",
+      "value": "The plain backup will be encrypted with this password and saved on this device"
+    },
+    {
+      "name": "hotp_generate_failed",
+      "value": "Failed to generate the HOTP code"
+    },
+    {
+      "name": "select_entries_first",
+      "value": "Select at least one entry first"
+    },
+    {
+      "name": "select_to_delete",
+      "value": "Select the entries to delete first"
+    },
+    {
+      "name": "delete_entry",
+      "value": "Delete entry"
+    },
+    {
+      "name": "delete",
+      "value": "Delete"
+    },
+    {
+      "name": "bio_slot_cleared",
+      "value": "Removed the invalid biometric slot. You can enable it again in Settings"
+    },
+    {
+      "name": "bio_not_enrolled",
+      "value": "Biometric unlock is not enabled. Enter your master password (enable face/fingerprint in Settings)"
+    },
+    {
+      "name": "bio_stale",
+      "value": "Biometric unlock is no longer valid (the vault was replaced). Enter your master password"
+    },
+    {
+      "name": "unlock_before_add",
+      "value": "Unlock the vault before adding entries"
+    },
+    {
+      "name": "scan_add",
+      "value": "Scan QR code"
+    },
+    {
+      "name": "manual_add",
+      "value": "Enter manually"
+    },
+    {
+      "name": "add_entry",
+      "value": "Add entry"
+    },
+    {
+      "name": "add_entry_msg",
+      "value": "Scan an otpauth QR code, or enter the secret and parameters manually"
+    },
+    {
+      "name": "unlock_before_scan",
+      "value": "Unlock the vault before scanning"
+    },
+    {
+      "name": "camera_denied",
+      "value": "Camera permission denied, cannot scan"
+    },
+    {
+      "name": "locked_pending_add",
+      "value": "Vault locked. The entry will be added after you unlock"
+    },
+    {
+      "name": "no_vault_pending_add",
+      "value": "Import a backup first; the linked entry will then be added automatically"
+    },
+    {
+      "name": "entry_exists",
+      "value": "This entry already exists, not added again"
+    },
+    {
+      "name": "batch_all_exist",
+      "value": "All entries in this batch already exist, nothing added"
+    },
+    {
+      "name": "tap_to_generate",
+      "value": "Tap to generate"
+    },
+    {
+      "name": "bio_or_pw_1",
+      "value": "Unlock with face, fingerprint or password"
+    },
+    {
+      "name": "bio_or_pw_2",
+      "value": "Enter your master password. You can enable face/fingerprint in Settings afterwards"
+    },
+    {
+      "name": "pw_placeholder_bio",
+      "value": "Master password (empty = biometric)"
+    },
+    {
+      "name": "pw_placeholder",
+      "value": "Master password"
+    },
+    {
+      "name": "unlocking",
+      "value": "Unlocking…"
+    },
+    {
+      "name": "unlock",
+      "value": "Unlock"
+    },
+    {
+      "name": "import_other_backup",
+      "value": "Import another backup file"
+    },
+    {
+      "name": "welcome_title",
+      "value": "Welcome to Aegis"
+    },
+    {
+      "name": "welcome_sub",
+      "value": "HarmonyOS port · fully compatible with Android Aegis backups"
+    },
+    {
+      "name": "welcome_1",
+      "value": "Import a .json backup exported from Android Aegis (plain or encrypted)."
+    },
+    {
+      "name": "welcome_2",
+      "value": "It is re-encrypted with your master password on this device, and unlocks directly next time."
+    },
+    {
+      "name": "welcome_3",
+      "value": "Afterwards you can add entries at any time with \"Scan QR code\"."
+    },
+    {
+      "name": "import_backup",
+      "value": "Import backup"
+    },
+    {
+      "name": "deselect_all",
+      "value": "Deselect all"
+    },
+    {
+      "name": "select_all",
+      "value": "Select all"
+    },
+    {
+      "name": "exit_batch",
+      "value": "Exit"
+    },
+    {
+      "name": "add_to_group",
+      "value": "Add to group"
+    },
+    {
+      "name": "remove_from_group",
+      "value": "Remove from group"
+    },
+    {
+      "name": "batch_hint",
+      "value": "Press and drag an entry up or down to reorder; tap to select and then group or delete in bulk"
+    },
+    {
+      "name": "sort_custom",
+      "value": "Custom"
+    },
+    {
+      "name": "select",
+      "value": "Select"
+    },
+    {
+      "name": "add_plus",
+      "value": "+ Add"
+    },
+    {
+      "name": "lock",
+      "value": "Lock"
+    },
+    {
+      "name": "import",
+      "value": "Import"
+    },
+    {
+      "name": "settings",
+      "value": "Settings"
+    },
+    {
+      "name": "search_hint",
+      "value": "Search entries…"
+    },
+    {
+      "name": "name",
+      "value": "Name"
+    },
+    {
+      "name": "group",
+      "value": "Group"
+    },
+    {
+      "name": "grp_added",
+      "value": "Added %d entries to the group"
+    },
+    {
+      "name": "grp_removed",
+      "value": "Removed %d entries from the group"
+    },
+    {
+      "name": "copied_code",
+      "value": "Copied %s"
+    },
+    {
+      "name": "delete_selected_q",
+      "value": "Delete the %d selected entries? This cannot be undone. A snapshot will be created if auto backup is on."
+    },
+    {
+      "name": "deleted_n",
+      "value": "Deleted %d entries"
+    },
+    {
+      "name": "wrong_pw",
+      "value": "Wrong master password (%d characters entered)"
+    },
+    {
+      "name": "unlock_failed_named",
+      "value": "Unlock failed: %s (the vault file may be corrupted or use an unsupported slot format)"
+    },
+    {
+      "name": "added_entry",
+      "value": "Added %s \"%s\""
+    },
+    {
+      "name": "migrated_n",
+      "value": "Imported %d entries%s, skipped %d duplicates"
+    },
+    {
+      "name": "n_entries_drag",
+      "value": "%d entries · long-press to drag"
+    },
+    {
+      "name": "n_entries",
+      "value": "%d entries"
+    },
+    {
+      "name": "selected_of_total",
+      "value": "%d / %d selected"
+    },
+    {
+      "name": "selected_n",
+      "value": "%d selected"
+    },
+    {
+      "name": "all",
+      "value": "All"
+    },
+    {
+      "name": "ungrouped",
+      "value": "Ungrouped"
+    },
+    {
+      "name": "save_failed",
+      "value": "Save failed: %s"
+    },
+    {
+      "name": "delete_failed",
+      "value": "Delete failed: %s"
+    },
+    {
+      "name": "import_failed",
+      "value": "Import failed: %s"
+    },
+    {
+      "name": "decrypt_failed",
+      "value": "Decryption failed: %s"
+    },
+    {
+      "name": "bio_failed",
+      "value": "Biometric unlock failed: %s (you can enter your master password)"
+    },
+    {
+      "name": "scan_failed",
+      "value": "Scan failed: %s"
+    },
+    {
+      "name": "qr_parse_failed",
+      "value": "Failed to parse the QR code: %s"
+    },
+    {
+      "name": "write_failed",
+      "value": "Failed to write the vault: %s"
+    },
+    {
+      "name": "migration_parse_failed",
+      "value": "Failed to parse the migration QR code: %s"
+    },
+    {
+      "name": "autolock_set",
+      "value": "Auto-lock set to \"%s\""
+    },
+    {
+      "name": "change_master_pw",
+      "value": "Change master password"
+    },
+    {
+      "name": "new_pw_hint",
+      "value": "Enter a new password; the old slot will be replaced"
+    },
+    {
+      "name": "backup_pw_ph",
+      "value": "Backup password (empty = master password)"
+    },
+    {
+      "name": "new_pw",
+      "value": "New password"
+    },
+    {
+      "name": "new_pw_again_empty",
+      "value": "Repeat (leave empty as well)"
+    },
+    {
+      "name": "new_pw_confirm",
+      "value": "Confirm new password"
+    },
+    {
+      "name": "use_master_pw",
+      "value": "Use master password"
+    },
+    {
+      "name": "empty_rules",
+      "value": "Leave both fields empty, or make both match"
+    },
+    {
+      "name": "pw_empty",
+      "value": "Password cannot be empty"
+    },
+    {
+      "name": "pw_mismatch",
+      "value": "The two entries do not match"
+    },
+    {
+      "name": "autolock",
+      "value": "Auto-lock"
+    },
+    {
+      "name": "autolock_hint",
+      "value": "Locks the vault after it stays in background for the set time. Picking a file or scanning does not count"
+    },
+    {
+      "name": "unavailable",
+      "value": "Not available"
+    },
+    {
+      "name": "unlock_to_enable_bio",
+      "value": "Unlock the vault before enabling biometric unlock"
+    },
+    {
+      "name": "bio_enabled",
+      "value": "Biometric unlock enabled (face or fingerprint)"
+    },
+    {
+      "name": "bio_disabled",
+      "value": "Biometric unlock disabled"
+    },
+    {
+      "name": "vault_unreadable",
+      "value": "The vault file is unreadable"
+    },
+    {
+      "name": "enc_with_master",
+      "value": "(encrypted with the master password)"
+    },
+    {
+      "name": "enc_with_backup_pw",
+      "value": "(encrypted with your backup password)"
+    },
+    {
+      "name": "export_encrypted",
+      "value": "Export encrypted backup"
+    },
+    {
+      "name": "export_enc_hint",
+      "value": "You may set a separate backup password. Leave both fields empty to use the current master password (the file can then be imported into Aegis with the master password)"
+    },
+    {
+      "name": "plain_exported",
+      "value": "Plain backup exported (no password protection — keep it safe)"
+    },
+    {
+      "name": "master_pw_changed",
+      "value": "Master password changed"
+    },
+    {
+      "name": "back",
+      "value": "\\u2039 Back"
+    },
+    {
+      "name": "locked_warn",
+      "value": "Vault locked: exporting, changing the password, biometrics and groups require unlocking first"
+    },
+    {
+      "name": "appearance",
+      "value": "Appearance"
+    },
+    {
+      "name": "appearance_hint",
+      "value": "Dark/light applies app-wide. \"Follow system\" tracks the system dark mode; no restart needed"
+    },
+    {
+      "name": "auto_backup",
+      "value": "Auto backup"
+    },
+    {
+      "name": "export_enc_hint_short",
+      "value": "Empty password = master password · unlock first"
+    },
+    {
+      "name": "export_plain",
+      "value": "Export plain backup"
+    },
+    {
+      "name": "export_plain_hint",
+      "value": "Unlock first (a plain export has no password protection)"
+    },
+    {
+      "name": "unlock_required",
+      "value": "Unlock the vault first"
+    },
+    {
+      "name": "bio_off_label",
+      "value": "Disable biometric unlock (face/fingerprint)"
+    },
+    {
+      "name": "bio_on_label",
+      "value": "Enable biometric unlock (face/fingerprint)"
+    },
+    {
+      "name": "group_manage",
+      "value": "Groups"
+    },
+    {
+      "name": "lock_now",
+      "value": "Lock now"
+    },
+    {
+      "name": "about_line1",
+      "value": "Aegis for HarmonyOS · ported from Android Aegis (GPLv3) · v0.1.0"
+    },
+    {
+      "name": "about_line2",
+      "value": "Compatibility core: scrypt + AES-256-GCM, byte-compatible with Android backups"
+    },
+    {
+      "name": "status_unlocked",
+      "value": "Unlocked"
+    },
+    {
+      "name": "status_locked",
+      "value": "Locked"
+    },
+    {
+      "name": "status_empty",
+      "value": "Not imported"
+    },
+    {
+      "name": "vault_status",
+      "value": "Vault: %s · %d entries / %d groups"
+    },
+    {
+      "name": "bio_op_failed",
+      "value": "Biometric operation failed: %s"
+    },
+    {
+      "name": "export_failed",
+      "value": "Export failed: %s"
+    },
+    {
+      "name": "change_failed",
+      "value": "Change failed: %s"
+    },
+    {
+      "name": "autolock_now_desc",
+      "value": "Immediately (lock on switching away)"
+    },
+    {
+      "name": "autolock_30s",
+      "value": "30 seconds"
+    },
+    {
+      "name": "autolock_1m",
+      "value": "1 minute"
+    },
+    {
+      "name": "autolock_5m",
+      "value": "5 minutes"
+    },
+    {
+      "name": "autolock_never",
+      "value": "Never auto-lock"
+    },
+    {
+      "name": "autolock_seconds",
+      "value": "%d seconds"
+    },
+    {
+      "name": "encrypted_exported",
+      "value": "Encrypted backup exported: aegis-harmony-encrypted.json"
+    },
+    {
+      "name": "private_dir",
+      "value": "App private folder"
+    },
+    {
+      "name": "chosen_folder",
+      "value": "Selected folder"
+    },
+    {
+      "name": "never",
+      "value": "Never"
+    },
+    {
+      "name": "auto_off",
+      "value": "Off"
+    },
+    {
+      "name": "not_backed_up",
+      "value": "Not backed up yet"
+    },
+    {
+      "name": "last_backup_at",
+      "value": "last %s"
+    },
+    {
+      "name": "auto_status",
+      "value": "On · on every change · %s · %s"
+    },
+    {
+      "name": "no_backup_dir",
+      "value": "No backup folder set"
+    },
+    {
+      "name": "write_dir_failed",
+      "value": "Failed to write to %s: %s"
+    },
+    {
+      "name": "folder_not_selected",
+      "value": "No folder selected yet"
+    },
+    {
+      "name": "folder_not_writable",
+      "value": "This folder is not writable: %s"
+    },
+    {
+      "name": "keep_recent_n",
+      "value": "Latest %d"
+    },
+    {
+      "name": "snapshots_count",
+      "value": "Snapshots (%d)"
+    },
+    {
+      "name": "snapshots_cleared_n",
+      "value": "Deleted %d snapshots"
+    },
+    {
+      "name": "backup_locked",
+      "value": "Vault locked — unlock before backing up"
+    },
+    {
+      "name": "saved_out",
+      "value": "Copied to the location you chose"
+    },
+    {
+      "name": "folder_chosen",
+      "value": "Backup folder set: %s"
+    },
+    {
+      "name": "folder_failed_toast",
+      "value": "This folder could not be used — see the reason below"
+    },
+    {
+      "name": "folder_writable",
+      "value": "Folder is writable, auto backup can run"
+    },
+    {
+      "name": "folder_still_unwritable",
+      "value": "Folder still not writable — see the reason below"
+    },
+    {
+      "name": "folder_revoked",
+      "value": "Folder permission revoked"
+    },
+    {
+      "name": "auto_off_hint",
+      "value": "No snapshots are created while off"
+    },
+    {
+      "name": "backup_location",
+      "value": "Backup location"
+    },
+    {
+      "name": "private_dir_hint",
+      "value": "No permission needed · backups are deleted with the app"
+    },
+    {
+      "name": "public_folder",
+      "value": "Custom folder (public storage)"
+    },
+    {
+      "name": "folder_not_chosen_hint",
+      "value": "Not selected · survives uninstall, but other apps can see the folder"
+    },
+    {
+      "name": "change_folder",
+      "value": "Change folder"
+    },
+    {
+      "name": "choose_folder",
+      "value": "Choose folder"
+    },
+    {
+      "name": "test_writable",
+      "value": "Test write"
+    },
+    {
+      "name": "clear_permission",
+      "value": "Clear permission"
+    },
+    {
+      "name": "folder_risk_external",
+      "value": "⚠ This folder is visible to other apps and file managers. Snapshots are still encrypted, but a private folder is preferable."
+    },
+    {
+      "name": "folder_risk_private",
+      "value": "⚠ The private folder is deleted when the app is uninstalled. Copy the snapshots you need with \"Save as\" first."
+    },
+    {
+      "name": "trigger_title",
+      "value": "Trigger: on every vault change"
+    },
+    {
+      "name": "trigger_hint",
+      "value": "Whenever the vault changes (adding, editing or deleting entries, groups, password), a snapshot is written. No change means no backup, and rapid changes are merged into one."
+    },
+    {
+      "name": "naming_title",
+      "value": "Versioning"
+    },
+    {
+      "name": "naming_ts",
+      "value": "Keep multiple timestamped files"
+    },
+    {
+      "name": "naming_ts_hint",
+      "value": "A new file per change; older snapshots beyond the keep count are removed"
+    },
+    {
+      "name": "naming_single",
+      "value": "Overwrite a fixed file name"
+    },
+    {
+      "name": "naming_single_hint",
+      "value": "Always writes the same aegis-backup.json, keeping only the latest (good for cloud/synced folders)"
+    },
+    {
+      "name": "naming_note_single",
+      "value": "Switching only affects future writes; existing timestamped snapshots are kept."
+    },
+    {
+      "name": "naming_note_ts",
+      "value": "The keep count applies to timestamped snapshots only; the fixed-name file is not counted."
+    },
+    {
+      "name": "keep_title",
+      "value": "Snapshots to keep (older ones removed)"
+    },
+    {
+      "name": "bk_pw_set",
+      "value": "Backup password: set"
+    },
+    {
+      "name": "bk_pw_unset",
+      "value": "Backup password: not set (snapshots open with the master password)"
+    },
+    {
+      "name": "bk_pw_replace_ph",
+      "value": "Enter a new password to replace"
+    },
+    {
+      "name": "bk_pw_reuse_ph",
+      "value": "Leave empty to reuse the current vault password"
+    },
+    {
+      "name": "save",
+      "value": "Save"
+    },
+    {
+      "name": "clear",
+      "value": "Clear"
+    },
+    {
+      "name": "bk_pw_saved",
+      "value": "Backup password saved"
+    },
+    {
+      "name": "bk_pw_cleared",
+      "value": "Snapshots now use the master password"
+    },
+    {
+      "name": "bk_pw_hint",
+      "value": "The backup password is stored inside the app sandbox and only unwraps snapshots. Without it, snapshots use the same encryption as the vault."
+    },
+    {
+      "name": "last_backup",
+      "value": "Last backup"
+    },
+    {
+      "name": "backing_up",
+      "value": "Backing up…"
+    },
+    {
+      "name": "backup_now",
+      "value": "Back up now"
+    },
+    {
+      "name": "clear_all",
+      "value": "Clear"
+    },
+    {
+      "name": "no_snapshots_yet",
+      "value": "No snapshots yet. Once auto backup is on, one is written whenever the vault changes."
+    },
+    {
+      "name": "save_as",
+      "value": "Save as"
+    },
+    {
+      "name": "snap_external_note",
+      "value": "Snapshots live in the folder you chose and survive uninstalling the app."
+    },
+    {
+      "name": "snap_private_note",
+      "value": "Snapshots live in the app private folder and are deleted with the app."
+    },
+    {
+      "name": "snap_tip",
+      "value": "For a new device or long-term storage, use \"Save as\" or \"Export encrypted backup\" in Settings and keep the file somewhere you trust."
+    },
+    {
+      "name": "save_out_failed",
+      "value": "Save as failed: %s"
+    },
+    {
+      "name": "backup_skipped",
+      "value": "Backup skipped"
+    },
+    {
+      "name": "backup_failed",
+      "value": "Backup failed: %s"
+    },
+    {
+      "name": "folder_not_chosen",
+      "value": "Not selected"
+    },
+    {
+      "name": "snap_time_size",
+      "value": "%s · %s"
+    },
+    {
+      "name": "backup_done",
+      "value": "Backup written: %s"
+    },
+    {
+      "name": "groups_line",
+      "value": "Groups: %s"
+    },
+    {
+      "name": "digits_n",
+      "value": "%d digits"
+    },
+    {
+      "name": "delete_entry_q",
+      "value": "Delete \"%s\"? The encrypted vault is written immediately and this cannot be undone."
+    },
+    {
+      "name": "random_key_failed",
+      "value": "Failed to generate a random secret"
+    },
+    {
+      "name": "bad_base32",
+      "value": "The secret is not valid Base32 — not saved"
+    },
+    {
+      "name": "saved",
+      "value": "Saved"
+    },
+    {
+      "name": "deleted",
+      "value": "Deleted"
+    },
+    {
+      "name": "entry_detail",
+      "value": "Entry details"
+    },
+    {
+      "name": "entry_missing",
+      "value": "This entry no longer exists (it may have been deleted)"
+    },
+    {
+      "name": "refresh_code",
+      "value": "Refresh code"
+    },
+    {
+      "name": "secret_section",
+      "value": "Secret and parameters (save after editing)"
+    },
+    {
+      "name": "base32_secret",
+      "value": "Base32 secret"
+    },
+    {
+      "name": "gen_random_key",
+      "value": "Generate random secret"
+    },
+    {
+      "name": "counter",
+      "value": "Counter"
+    },
+    {
+      "name": "pin_4",
+      "value": "PIN (4 digits)"
+    },
+    {
+      "name": "eg_pin",
+      "value": "e.g. 1234"
+    },
+    {
+      "name": "issuer",
+      "value": "Issuer"
+    },
+    {
+      "name": "issuer_ph",
+      "value": "Issuer"
+    },
+    {
+      "name": "name_account",
+      "value": "Name / account"
+    },
+    {
+      "name": "name_ph",
+      "value": "Name"
+    },
+    {
+      "name": "note",
+      "value": "Note"
+    },
+    {
+      "name": "note_ph",
+      "value": "Note (optional)"
+    },
+    {
+      "name": "favorite",
+      "value": "Favorite"
+    },
+    {
+      "name": "no_groups_yet",
+      "value": "No groups yet — create one in Settings → Groups"
+    },
+    {
+      "name": "save_dirty",
+      "value": "Save*"
+    },
+    {
+      "name": "no_groups",
+      "value": "(no group)"
+    },
+    {
+      "name": "cannot_generate",
+      "value": "(cannot generate)"
+    },
+    {
+      "name": "detail_save_failed",
+      "value": "Save failed: %s"
+    },
+    {
+      "name": "pin_required",
+      "value": "%s requires a PIN — not saved"
+    },
+    {
+      "name": "detail_meta",
+      "value": "Type %s · %d digits · %s"
+    },
+    {
+      "name": "current_meta",
+      "value": "Current: %s · %d digits · %s"
+    },
+    {
+      "name": "meta_counter",
+      "value": " · counter %d"
+    },
+    {
+      "name": "meta_period",
+      "value": " · period %d s"
+    },
+    {
+      "name": "preview_line",
+      "value": "Preview %s"
+    },
+    {
+      "name": "add_locked",
+      "value": "Vault is locked — cannot add entries"
+    },
+    {
+      "name": "need_issuer_or_name",
+      "value": "Fill in at least the issuer or the account name"
+    },
+    {
+      "name": "need_secret",
+      "value": "Enter the secret (Base32)"
+    },
+    {
+      "name": "invalid_base32",
+      "value": "The secret is not valid Base32"
+    },
+    {
+      "name": "secret_empty",
+      "value": "The secret is empty — cannot generate a code"
+    },
+    {
+      "name": "dup_entry",
+      "value": "This entry already exists (same secret and name) — not added again"
+    },
+    {
+      "name": "type",
+      "value": "Type"
+    },
+    {
+      "name": "eg_issuer",
+      "value": "e.g. GitHub"
+    },
+    {
+      "name": "account_name",
+      "value": "Account name"
+    },
+    {
+      "name": "eg_account",
+      "value": "e.g. alice@example.com"
+    },
+    {
+      "name": "secret_field",
+      "value": "Secret (Base32)"
+    },
+    {
+      "name": "eg_secret",
+      "value": "e.g. JBSWY3DPEHPK3PXP"
+    },
+    {
+      "name": "advanced",
+      "value": "Advanced"
+    },
+    {
+      "name": "algo",
+      "value": "Algorithm"
+    },
+    {
+      "name": "digits",
+      "value": "Digits"
+    },
+    {
+      "name": "period_sec",
+      "value": "Period (seconds)"
+    },
+    {
+      "name": "start_counter",
+      "value": "Start counter"
+    },
+    {
+      "name": "groups_multi",
+      "value": "Groups (multiple allowed)"
+    },
+    {
+      "name": "preview_code",
+      "value": "Preview code"
+    },
+    {
+      "name": "saving",
+      "value": "Saving…"
+    },
+    {
+      "name": "preview_failed",
+      "value": "Preview failed: %s"
+    },
+    {
+      "name": "added_typed",
+      "value": "Added %s \"%s\""
+    },
+    {
+      "name": "pin4_required",
+      "value": "%s requires a 4-digit PIN"
+    },
+    {
+      "name": "algo_line",
+      "value": "%s · %d digits"
+    },
+    {
+      "name": "new_group",
+      "value": "New group"
+    },
+    {
+      "name": "group_name_ph",
+      "value": "Group name"
+    },
+    {
+      "name": "no_entries",
+      "value": "No entries"
+    },
+    {
+      "name": "members",
+      "value": "Members"
+    },
+    {
+      "name": "rename",
+      "value": "Rename"
+    },
+    {
+      "name": "create_failed",
+      "value": "Cannot create: the name is empty or already exists"
+    },
+    {
+      "name": "rename_failed",
+      "value": "Rename failed"
+    },
+    {
+      "name": "group_updated",
+      "value": "Group updated"
+    },
+    {
+      "name": "delete_group",
+      "value": "Delete group"
+    },
+    {
+      "name": "group_deleted",
+      "value": "Group deleted"
+    },
+    {
+      "name": "order_updated",
+      "value": "Group order updated"
+    },
+    {
+      "name": "new_group_plus",
+      "value": "+ New group"
+    },
+    {
+      "name": "groups_locked",
+      "value": "Vault locked — unlock before managing groups"
+    },
+    {
+      "name": "drag_hint",
+      "value": "Long-press the ⠿ handle or the name and drag up/down to reorder"
+    },
+    {
+      "name": "no_groups_empty",
+      "value": "No groups yet"
+    },
+    {
+      "name": "groups_hint",
+      "value": "Assign groups on the entry detail page. Groups are exported with the backup and are compatible with Android Aegis."
+    },
+    {
+      "name": "write_failed_short",
+      "value": "Write failed: %s"
+    },
+    {
+      "name": "usage_entries",
+      "value": "%d entries"
+    },
+    {
+      "name": "name_required",
+      "value": "Name cannot be empty"
+    },
+    {
+      "name": "delete_group_q",
+      "value": "Delete group \"%s\"? Its %d entries will not be deleted, only unassigned."
+    },
+    {
+      "name": "delete_empty_group_q",
+      "value": "Delete the empty group \"%s\"?"
+    },
+    {
+      "name": "backup_section",
+      "value": "Backup"
+    },
+    {
+      "name": "security_section",
+      "value": "Security"
+    },
+    {
+      "name": "appearance_follow",
+      "value": "Follow system"
+    },
+    {
+      "name": "appearance_light",
+      "value": "Light"
+    },
+    {
+      "name": "appearance_dark",
+      "value": "Dark"
+    },
+    {
+      "name": "language",
+      "value": "Language"
+    },
+    {
+      "name": "follow_system",
+      "value": "Follow system"
+    },
+    {
+      "name": "edit_mode",
+      "value": "Custom mode"
+    },
+    {
+      "name": "done",
+      "value": "Done"
+    }
+  ]
+}

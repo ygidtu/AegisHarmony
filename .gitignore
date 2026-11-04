@@ -1,0 +1,42 @@
+# HarmonyOS build output
+/build
+/entry/build
+/.hvigor
+/.idea
+/oh_modules
+/entry/oh_modules
+*.hap
+*.app
+
+# Local signing material must never be committed
+local.properties
+*.p12
+*.p7b
+*.cer
+*.keystore
+*.jks
+signing/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Python prototype (tools/compat_probe)
+.venv/
+__pycache__/
+*.pyc
+
+# Android reference repo (separate read-only repo, DO NOT commit per AGENTS.md)
+Aegis/
+
+# WorkBuddy agent-internal data (memory / task logs) — not project source
+.workbuddy/
+
+# Node reference port build artifacts (tools/compat_probe/node_port)
+node_modules/
+dist/
+
+# brand/ deliverables are small, reviewed, and must be versioned
+!/brand/dist/
+!/brand/dist/**

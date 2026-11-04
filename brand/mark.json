@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name_zh": "Aegis",
+    "name_en": "Aegis"
+  },
+  "palette": {
+    "primary": "#146C94",
+    "structural": "#0E1F2B",
+    "accent": "#48D2BE",
+    "panel": "#F3F0E8"
+  },
+  "canvas": 100,
+  "min_size_px": 16,
+  "motif": [
+    {
+      "type": "arc",
+      "cx": 50,
+      "cy": 50,
+      "rx": 32,
+      "ry": 32,
+      "start": 84,
+      "end": 28,
+      "fill": "none",
+      "stroke": "primary",
+      "width": 11,
+      "cap": "butt"
+    }
+  ],
+  "notes": "断口时间环：单弧 304 度（84 跨 0 到 28），缺口 56 度置于 5 点钟方向。TOTP 的唯一定义性特征——周期将尽但尚未归零。单图元，无辅助族，层级全部由负空间承担；平头切口而非圆头，避免 16px 下产生圆点伪影。"
+}
