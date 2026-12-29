@@ -92,11 +92,11 @@ struct BackupSettings {
       if (uris.length === 0) {
         return;
       }
-      const f = fileIo.openSync(uris[0], fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.TRUNC);
+      const f = await fileIo.open(uris[0], fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.TRUNC);
       try {
-        fileIo.writeSync(f.fd, text);
+        await fileIo.write(f.fd, text);
       } finally {
-        fileIo.closeSync(f);
+        await fileIo.close(f);
       }
       promptAction.showToast({ message: $r('app.string.saved_out'), duration: 2000 });
     } catch (e) {
